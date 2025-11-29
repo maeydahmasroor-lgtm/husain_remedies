@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "figma": {
+      "httpUrl": "https://mcp.figma.com/mcp",
+      "headers": {
+        "Authorization": "Bearer figd_K8BXEzoo07g15_Wax6OSauGNWn4mHic-8r7JsWU1"
+      }
+    }
+  }
+}
